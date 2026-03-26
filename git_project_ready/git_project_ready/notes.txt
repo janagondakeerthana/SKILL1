@@ -1,0 +1,9 @@
+Git Project Notes
+
+Initial version created.
+This project demonstrates:
+- File creation
+- Branching concept (feature-update, bug-fix)
+- Merging branches
+
+Main branch content.
